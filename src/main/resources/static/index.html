@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#007965">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'self'">
+  <title>CareDesk · Clinic overview</title>
+  <link rel="icon" href="/logo.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <aside>
+    <a class="logo" href="#overview"><img src="/logo.svg" width="38" height="38" alt="">CareDesk</a>
+    <div class="group-title">Workspace</div>
+    <nav aria-label="Main"></nav>
+    <div class="bottom">
+      <button class="link" id="help"><svg class="icon"><use href="/icons.svg#circle-help"/></svg>Quick guide</button>
+      <div class="profile"><div class="avatar"><svg class="icon"><use href="/icons.svg#hospital"/></svg></div>
+        <div><b>Demo clinic</b><small>Fictional records only</small></div>
+      </div>
+    </div>
+  </aside>
+  <main>
+    <div id="content" aria-busy="true">Opening clinic…</div>
+  </main>
+  <dialog id="modal" aria-labelledby="title"></dialog>
+  <div id="message" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
