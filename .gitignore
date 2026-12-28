@@ -1,0 +1,17 @@
+/target/
+/data/
+*.log
+*.mv.db
+*.trace.db
+.env
+.env.*
+!.env.example
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+.DS_Store
+Thumbs.db
+*.jar
